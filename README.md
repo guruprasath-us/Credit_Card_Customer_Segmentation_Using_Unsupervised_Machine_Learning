@@ -90,7 +90,6 @@ Important features include:
 5. Explore the clustering results and visualizations.
 
 ## 👨‍💻 Author
-
 **Guru Prasath S.**
 
 - GitHub: https://github.com/guruprasath-us
